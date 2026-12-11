@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-110008-3818-CoxeterMagicWordImpliesHypercube",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $(W,S)$ be any Coxeter system and let $v,w\\in W$ satisfy $v\\le w$ in the strong Bruhat order. A positional subword of a reduced expression $Q=(q_1,\\ldots,q_\\ell)$ for $w$ is a sequence $(r_1,\\ldots,r_\\ell)$ obtained by choosing $r_j\\in\\{e,q_j\\}$ independently at each position, where $e$ is the identity. Suppose there exists a reduced expression $Q$ for $w$ with exactly one such sequence having product $r_1\\cdots r_\\ell=v$.\n\nMust the full Bruhat interval $[v,w]$ then be a hypercube, meaning order-isomorphic to the subsets of a finite set ordered by inclusion? If so, Elek asks for a Coxeter-theoretic proof.",
+          "title": "Do magic words force hypercubes in Coxeter groups?",
+          "value": "An affirmative answer would give a reduced-expression certificate of booleanness for Bruhat intervals across all Coxeter systems."
+        },
+        "zh": {
+          "statement": "设 $(W,S)$ 为任意 Coxeter 系统，且 $v,w\\in W$ 在强 Bruhat 序中满足 $v\\le w$。给定 $w$ 的一个约化表达式 $Q=(q_1,\\ldots,q_\\ell)$，在每个位置独立选取 $r_j\\in\\{e,q_j\\}$，所得序列 $(r_1,\\ldots,r_\\ell)$ 称为一个位置子词，其中 $e$ 是单位元。假设 $w$ 存在一个约化表达式 $Q$，恰有一个位置子词满足 $r_1\\cdots r_\\ell=v$。\n\n整个 Bruhat 区间 $[v,w]$ 是否必为超立方体，即与某个有限集合的全体子集按包含关系构成的偏序集序同构？若结论成立，Elek 希望找到一个 Coxeter 理论证明。",
+          "title": "任意 Coxeter 群中，魔法词是否蕴含超立方体？",
+          "value": "若推广成立，任意 Coxeter 系统中都可以用具有唯一位置子词的约化表达式来判定相应 Bruhat 区间为布尔格。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Balázs Elek"
+        ],
+        "locator": "Remark Three dot Four in the first subsection of Section Three, printed page eight.",
+        "path": "README.md",
+        "prior_credit": "Balázs Elek proved the implication for Weyl groups in Corollary Three dot Two using a geometric argument. In Remark Three dot Four, he asks about the extension to Coxeter groups and seeks a Coxeter-theoretic proof if the extension holds.",
+        "revision": "7798a0e3f96a7e3db65bb885d64bd8d87f21dcc6",
+        "sha256": "ccc6fb69d5b69771671e585db25c740b5e40ae2dac1e90ae230b90c393d4a855"
+      },
+      "state": "preparing",
+      "target_digest": "5c9310f3d93062d6fd100c65a6bdcea15d1018b24eb34b82b0da2f74b2aced92"
+    }
+  }
 }
